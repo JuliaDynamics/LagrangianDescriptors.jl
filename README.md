@@ -18,6 +18,6 @@ LagrangianDescriptors.jl is a Julia package for *painting the phase portrait* of
 
 ![Lagrangian descriptors of the Lorenz system on slices sweeping through its attractor](https://juliadynamics.github.io/LagrangianDescriptors.jl/dev/examples/lorenz/lorenz_sweeps.gif)
 
-The package is not registered yet. To install it, run `import Pkg; Pkg.add(url = "https://github.com/JuliaDynamics/LagrangianDescriptors.jl")`.
+To install it, run `import Pkg; Pkg.add("LagrangianDescriptors")`.
 
 All further information is provided in the documentation, which you can find [online](https://juliadynamics.github.io/LagrangianDescriptors.jl/dev/) or build locally by running the `docs/make.jl` file.

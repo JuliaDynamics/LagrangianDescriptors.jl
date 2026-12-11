@@ -48,8 +48,6 @@ build_docs_with_style(
     pages, LagrangianDescriptors;
     bib,
     linkcheck_ignore = [
-        # the stable documentation only exists after the first release
-        r"^https://juliadynamics\.github\.io/LagrangianDescriptors\.jl/stable/?$",
         # GitHub rate-limits the check of this page, with status 429, although it exists
         r"^https://github\.com/JuliaDynamics/LagrangianDescriptors\.jl/blob/main/LICENSE$",
     ],
